@@ -1,0 +1,140 @@
+@media (max-width: 1200px) {
+    .cont {
+        width: 900px;
+        
+    }
+
+    .grid_it {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 9px;
+    }
+    .grid_it2 {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 9px;
+    }
+
+    .items {
+        padding-block: 235px;
+    }
+    .textp {
+        padding-inline: 170px;
+    }
+
+    .grid_it2 {
+        gap: 20px;
+    }
+    .items_{
+        padding-inline: 30px;
+    }
+}
+@media (max-width: 992px) {
+    .cont {
+        width: 700px;
+        
+    }
+    
+    .grid_it2 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .yanki {
+        font-size: 55px;
+    }
+
+    .grid_it {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 7px;
+    }
+
+    .items {
+        padding-block: 275px;
+    }
+
+    input {
+        padding-inline: 250px;
+        padding-block: 13px;
+    }
+
+    .form_in button {
+        padding-block: 13px;
+        padding-inline: 265px;
+    }
+    .textp {
+        padding-inline: 150px;
+    }
+    
+
+    
+}
+@media (max-width: 768px) {
+    .cont {
+        width: 500px;
+        
+    }
+    .links {
+        display: none;
+    }
+
+
+    .yanki {
+        font-size: 45px;
+    }
+
+    .ham {
+        display: flex;
+    }
+
+    #buy {
+        display: none;
+    }
+    #heart {
+        display: none;
+    }
+
+    .grid_it {
+        grid-template-columns: repeat(1, 1fr);
+    }
+      .grid_it2 {
+        grid-template-columns: repeat(1, 1fr);
+    }
+    
+
+     input {
+        padding-inline: 150px;
+        padding-block: 11px;
+    }
+
+    .form_in button {
+        padding-block: 11px;
+        padding-inline: 165px;
+    }
+    .cont h2{
+        font-size: 30px;
+    }
+
+    .items {
+        padding-block: 400px;
+    }
+
+    .textp {
+        padding-inline: 100px;
+    }
+}
+@media (max-width: 576px) {
+    .cont {
+        width: 100%;
+    }
+
+     input {
+        padding-inline: 100px;
+        padding-block: 11px;
+    }
+
+    .form_in button {
+        padding-block: 11px;
+        padding-inline: 115px;
+    }
+    .cont h2{
+        font-size: 30px;
+    }
+}

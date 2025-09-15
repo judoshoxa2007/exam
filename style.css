@@ -1,0 +1,285 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Jost", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+.promo {
+    background: url(img/main_back.png) no-repeat;
+    background-size: cover;
+    height: 900px;
+}
+
+.cont {
+    margin: auto;
+    width: 1140px;
+}
+
+.yanki {
+    color: white;
+    font-family: Raleway;
+    font-weight: 400;
+    font-style: Light;
+    font-size: 65px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 24px;
+}
+
+.ham {
+    display: none;
+}
+
+.links {
+    gap: 25px;
+    display: flex;
+}
+
+.links a {
+    font-family: Raleway;
+    font-weight: 300;
+    font-style: Light;
+    font-size: 18px;
+    line-height: 100%;
+    text-decoration: none;
+    color: white;
+}
+
+.links a:hover {
+    transform: scale(1.1);
+    transition: 0.4s;
+    text-decoration: underline;
+    color: #e0bea2;
+}
+.links a:active {
+    transform: scale(0.9);
+    transition: 0.2s;
+    text-decoration: none;
+}
+
+.icons {
+    display: flex;
+    gap: 30px;
+}
+
+.icons img:hover {
+    transform: scale(1.1);
+    transition: 0.4s;
+    cursor: pointer;
+}
+
+.main1 {
+    text-align: center;
+    padding-top: 329px;
+}
+
+.main1 h2 {
+    font-family: Raleway;
+    font-weight: 300;
+    font-size: 46px;
+    color: white;
+    height: 50px;
+}
+
+.main1 p {
+    font-family: Raleway;
+    font-weight: 300;
+    font-style: Light;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: white;
+}
+
+.arrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding-top: 20px;
+}
+
+.cont h3 {
+    font-family: Raleway;
+    font-weight: 300;
+    font-size: 36px;
+    line-height: 100%;
+    padding-top: 100px;
+    padding-bottom: 50px;
+}
+
+.grid_it {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    padding-bottom: 100px;
+    gap: 15px;
+}
+
+.items {
+    padding-block: 200px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    transition: 0.4s;
+}
+
+.items:hover {
+    transform: translateY(-5px);
+    transition: 0.4s;
+}
+
+.items:active {
+    transform: scale(0.95);
+}
+
+.pos_info {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding-block: 9px;
+    font-family: Raleway;
+    font-weight: 300;
+    font-style: Light;
+    font-size: 20px;
+    line-height: 100%;
+    color: white;
+    text-align: center;
+    background-color: #e0bea2bf;
+    backdrop-filter: blur(6px);
+}
+
+.cont h2 {
+    padding-bottom: 50px;
+    text-align: center;
+    font-family: Raleway;
+    font-weight: 300;
+    font-style: Light;
+    font-size: 36px;
+    line-height: 100%;
+    text-align: center;
+}
+
+.form_in {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+input {
+    justify-content: center;
+    padding-inline: 283px;
+    padding-block: 15px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.form_in button {
+    padding-block: 15px;
+    padding-inline: 300px;
+    background-color: #e0bea2;
+    color: white;
+    font-family: Raleway;
+    font-weight: 200;
+    font-style: ExtraLight;
+    font-size: 16px;
+    line-height: 100%;
+    text-align: center;
+    border: 0;
+}
+
+.form_in button:hover {
+    transition: 0.4s;
+}
+.form_in button:active {
+    color: rgba(37, 37, 37, 0.5);
+    border: 1px solid rgba(37, 37, 37, 0.5);
+    background-color: white;
+    transform: scale(0.95);
+}
+
+.textp {
+    padding-top: 20px;
+    text-align: center;
+    padding-inline: 260px;
+    margin: auto;
+}
+
+.textp p {
+    font-family: Raleway;
+    font-weight: 200;
+    font-style: ExtraLight;
+    font-size: 16px;
+    line-height: 100%;
+    text-align: center;
+    line-height: 20px;
+}
+
+.grid_it2 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+    gap: 46px;
+    padding-top: 100px;
+}
+
+.items_ {
+    padding-block: 15px;
+    padding-inline: 50px;
+    cursor: pointer;
+    
+}
+.items_ h4 {
+    font-family: Raleway;
+    font-weight: 300;
+    font-size: 20px;
+    line-height: 100%;
+    padding-bottom: 20px;
+}
+
+.items_ h4:hover {
+    transform: scale(1.01);
+    transition: 0.4s;
+
+    color: #e0bea2;
+}
+.items_ h4:active {
+    transform: scale(1.01);
+    transition: 0.4s;
+    color: black;
+}
+
+.items_ p:hover {
+    transform: scale(1.01);
+    transition: 0.4s;
+
+    color: #e0bea2;
+}
+.items_ p:active {
+    transform: scale(0.99);
+    transition: 0.4s;
+    color: black;
+}
+
+.social {
+    padding-bottom: 10px;
+}
+.items_ p {
+    font-family: Raleway;
+    font-weight: 200;
+    font-style: ExtraLight;
+    font-size: 16px;
+    line-height: 100%;
+    padding-bottom: 10px;
+}
